@@ -11,7 +11,6 @@ Proyecto de MGVD sobre la velocidad y calidad de la inicialización de k-means m
 - `final/` contiene los ejecutores, CSV, configuraciones, resúmenes y la figura del barrido.
 - `resultados/avance/` conserva las mediciones iniciales de Song.
 
-La presentación y el informe están disponibles en el [repositorio del ramo](https://github.com/Bassmin/ProyectosS2/tree/main/MGVD).
 
 ## Instalación
 
