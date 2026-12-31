@@ -1,0 +1,9 @@
+venv/
+datos/
+__pycache__/
+.pytest_cache/
+resultados_simulados/
+
+!final/datos/
+!final/datos/*.csv
+!final/datos/*.json

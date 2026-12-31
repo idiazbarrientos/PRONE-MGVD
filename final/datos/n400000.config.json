@@ -1,0 +1,32 @@
+{
+  "dataset": "rcv1",
+  "n": 400000,
+  "nOriginal": 804414,
+  "d": 47236,
+  "nnz": 30281576,
+  "ks": [
+    4
+  ],
+  "semillas": [
+    0,
+    1,
+    2
+  ],
+  "metodos": [
+    "kpp",
+    "prone"
+  ],
+  "maxIterLloyd": 20,
+  "submuestraSemilla": 12345,
+  "preprocesamiento": "TF-IDF L2, CSR float32",
+  "hilos": 1,
+  "python": "3.13.3",
+  "plataforma": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "versiones": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.1",
+    "psutil": "7.2.2"
+  }
+}

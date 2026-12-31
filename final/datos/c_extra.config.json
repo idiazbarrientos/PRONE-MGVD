@@ -1,0 +1,32 @@
+{
+  "dataset": "census",
+  "n": 2458285,
+  "nOriginal": 2458285,
+  "d": 68,
+  "nnz": 71928503,
+  "ks": [
+    10,
+    50
+  ],
+  "semillas": [
+    3,
+    4
+  ],
+  "metodos": [
+    "kpp",
+    "prone"
+  ],
+  "maxIterLloyd": 20,
+  "submuestraSemilla": 12345,
+  "preprocesamiento": "crudo",
+  "hilos": 1,
+  "python": "3.13.3",
+  "plataforma": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "versiones": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numba": "0.68.1",
+    "psutil": "7.2.2"
+  }
+}

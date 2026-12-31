@@ -1,0 +1,8 @@
+*.bat text eol=crlf
+*.sh text eol=lf
+*.npz binary
+*.npy binary
+final/**/*.csv text eol=lf
+final/*.csv text eol=lf
+final/*.pdf binary
+final/*.pptx binary
