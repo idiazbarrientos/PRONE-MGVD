@@ -45,8 +45,7 @@ Para repetir los experimentos completos, trabaje en una copia independiente para
 
 ```sh
 python src/datos.py descargar
-mkdir -p final/datos_publicados
-mv final/datos final/datos_publicados/datos
+mv final/datos final/datos_publicados
 mkdir final/datos
 mv resultados/avance/song_confirmado.csv resultados/avance/song_publicado.csv
 mv resultados/avance/song_confirmado.config.json resultados/avance/song_publicado.config.json
